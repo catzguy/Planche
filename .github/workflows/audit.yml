@@ -1,7 +1,10 @@
 # Dependency audit: npm and Rust advisories, and the checksum of the committed
 # Gradle wrapper. Weekly, on lockfile changes, and on demand. A new advisory
 # fails the job; the --ignore list names the Linux/GTK advisories that have no
-# fix until Tauri moves to gtk-rs 0.20 (docs/REVUE_SECURITE_2026-11-08.md).
+# fix until Tauri moves to gtk-rs 0.20 (docs/REVUE_SECURITE_2026-11-08.md), and
+# RUSTSEC-2026-0543 (chrono unmaintained): chrono is only an optional
+# dependency of serde_with (via tauri-utils) listed in Cargo.lock, never
+# compiled into Planche.
 name: Audit
 
 on:
@@ -53,4 +56,5 @@ jobs:
           --ignore RUSTSEC-2026-0370
           --ignore RUSTSEC-2026-0371
           --ignore RUSTSEC-2026-0372
+          --ignore RUSTSEC-2026-0543
         working-directory: planche/src-tauri
