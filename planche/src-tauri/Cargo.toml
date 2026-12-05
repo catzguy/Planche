@@ -34,7 +34,7 @@ regex = "1.13.1"
 anyhow = "1.0.104"
 image = { version = "0.25.10", default-features = false, features = ["jpeg", "png", "gif", "bmp", "webp"] }
 uuid = { version = "1.29.0", features = ["v4"] }
-tauri-plugin-dialog = "2.8.3"
+tauri-plugin-dialog = "2.9.0"
 futures-util = "0.3.34"
 percent-encoding = "2.3.2"
 url = "2.5.8"
@@ -67,7 +67,7 @@ strip = true
 tauri-plugin-single-instance = "2.5.4"
 # Error dialog shown before the window exists (unreadable library); same
 # version and features as tauri-plugin-dialog, so it is compiled once.
-rfd = { version = "0.16", default-features = false, features = ["common-controls-v6"] }
+rfd = { version = "0.18", default-features = false, features = ["common-controls-v6"] }
 
 # unrar_sys with its build script fixed for cross-compilation (vendor/unrar_sys/build.rs)
 # and UnRAR's header reading made iterative (dll.cpp); unrar without panics on
